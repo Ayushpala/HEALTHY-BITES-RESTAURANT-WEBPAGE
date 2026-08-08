@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Food Menu</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="Style.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-light p-3">
+      <div class="container-fluid">
+        <a class="navbar-brand" style="margin-left: 10%" href="#"
+          >Healthy Bites</a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Menu
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Veg Options</a></li>
+                <li><a class="dropdown-item" href="#">Non-veg Options</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li>
+                  <a class="dropdown-item" href="#">Something else here</a>
+                </li>
+              </ul>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">Reviews</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">About us</a>
+            </li>
+            <li class="nav-item">
+              <!-- <a class="nav-link disabled">Disabled</a> -->
+            </li>
+          </ul>
+          <form class="d-flex" style="margin-left: 2%" role="search">
+            <button class="btn btn-outline-secondary" type="submit">
+              Order Now
+            </button>
+          </form>
+        </div>
+      </div>
+    </nav>
+
+    <h3 class="mt-5 text-center">Current Cravings</h3>
+
+    <div class="collection mt-5 text-center">
+      <button type="button" class="btn btn-outline-secondary ms-3 me-3">
+        Indian
+      </button>
+      <button type="button" class="btn btn-outline-secondary ms-3 me-3">
+        Italian
+      </button>
+      <button type="button" class="btn btn-outline-secondary ms-3 me-3">
+        Chinese
+      </button>
+      <button type="button" class="btn btn-outline-secondary ms-3 me-3">
+        Mexican
+      </button>
+      <button type="button" class="btn btn-outline-secondary ms-3 me-3">
+        Japanese
+      </button>
+      <button type="button" class="btn btn-outline-secondary ms-3 me-3">
+        Continental
+      </button>
+    </div>
+
+    <div class="menu mt-5">
+      <div class="card" style="width: 18rem; margin-bottom: 4%;">
+        <img src="https://d3h1lg3ksw6i6b.cloudfront.net/media/image/2019/03/20/63086573db9a4d3bab78628a6834f9ca_GAA_Unripe+Jackfruit%2C+Roti%2C+Pickles.jpg" class="card-img-top" alt="..." />
+        <div class="card-body">
+          <h5 class="card-title">Indian</h5>
+          <p class="card-text">
+            Aromatic spices and rich curries featuring diverse regional flavors, vibrant herbs, and traditional clay-oven breads.
+          </p>
+          <button type="button" class="btn btn-secondary">Order Now</button>
+        </div>
+      </div>
+
+      <div class="card" style="width: 18rem; margin-bottom: 4%;">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwEYYBbD33ig9Pbcel7iOhKc_wUt6k2wiFrg&s" class="card-img-top" alt="..." />
+        <div class="card-body">
+          <h5 class="card-title">Italian</h5>
+          <p class="card-text">
+            Mediterranean simplicity highlighting fresh pasta, high-quality olive oils, and artisanal cheeses and herbs.
+          </p>
+          <button type="button" class="btn btn-secondary">Order Now</button>
+        </div>
+      </div>
+
+      <div class="card" style="width: 18rem; margin-bottom: 4%;">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcXktypLSqvgxgmib0A_C1y_zgk6N-ozlauA&s" class="card-img-top" alt="..." />
+        <div class="card-body">
+          <h5 class="card-title">Chinese</h5>
+          <p class="card-text">
+            Masterful balance of sweet, salty, and spicy notes using high-heat stir-frying, steamed dim-sum, and aromatics.
+          </p>
+          <button type="button" class="btn btn-secondary">Order Now</button>
+        </div>
+      </div>
+
+      <div class="card" style="width: 18rem; margin-bottom: 4%;">
+        <img src="https://www.shutterstock.com/image-photo/healthy-simple-mexican-tacos-meat-260nw-2466683611.jpg" class="card-img-top" alt="..." />
+        <div class="card-body">
+          <h5 class="card-title">Maxican</h5>
+          <p class="card-text">
+            Bold, festive cuisine defined by earthy chilies, corn tortillas, fresh salsas, and slow-cooked savory meat fillings.
+          </p>
+          <button type="button" class="btn btn-secondary">Order Now</button>
+        </div>
+      </div>
+
+      <div class="card" style="width: 18rem; margin-bottom: 4%;">
+        <img src="https://b3461660.smushcdn.com/3461660/wp-content/uploads/2024/02/Ramen-most-famous-food-in-Japan.jpg?lossy=2&strip=1&webp=1" class="card-img-top" alt="..." />
+        <div class="card-body">
+          <h5 class="card-title">Japanese</h5>
+          <p class="card-text">
+            Artful precision focusing on seasonal freshness, delicate seafood, and elegant, minimalist plating techniques.
+          </p>
+          <button type="button" class="btn btn-secondary">Order Now</button>
+        </div>
+      </div>
+
+      <div class="card mb-5" style="width: 18rem; margin-bottom: 4%;">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS97eTmbaFmalqRIbmkV8Pbq57OJ2wGrVaP1A&s" class="card-img-top" alt="..." />
+        <div class="card-body">
+          <h5 class="card-title">Continental</h5>
+          <p class="card-text">
+            Refined European classics emphasizing elegant butter-based sauces, quality proteins, and sophisticated, modern fine-dining presentation styles.
+          </p>
+          <button type="button" class="btn btn-secondary">Order Now</button>
+        </div>
+      </div>
+    </div>
+
+    <footer class="bg-dark pt-5">
+        <div class="row ">
+            <div class="container d-flex pb-4">
+                <div class="col-md-3">
+                <h4 class="text-light text-center">Services</h4>
+                <a href="#" class="text-decoration-none text-light">Home Delivery</a>
+                <a href="#" class="text-decoration-none text-light">Order Tracking</a>
+                <a href="#" class="text-decoration-none text-light">Subscription Boxes</a>
+                <a href="#" class="text-decoration-none text-light">Corporate Catering</a>
+                <a href="#" class="text-decoration-none text-light">Special Offers</a>
+            </div>
+            <div class="col-md-3">
+                <h4 class="text-light text-center">Quick Links</h4>
+                <a href="#" class="text-decoration-none text-light">Our Menu</a>
+                <a href="#" class="text-decoration-none text-light">Book a Table</a>
+                <a href="#" class="text-decoration-none text-light">Order Online</a>
+                <a href="#" class="text-decoration-none text-light">Locations</a>
+                <a href="#" class="text-decoration-none text-light">Contact Us</a>
+
+            </div>
+            <div class="col-md-3">
+                <h4 class="text-light text-center">About Us</h4>
+                <a href="#" class="text-decoration-none text-light">Our Mission</a>
+                <a href="#" class="text-decoration-none text-light">Sourcing Policy</a>
+                <a href="#" class="text-decoration-none text-light">Sustainability</a>
+                <a href="#" class="text-decoration-none text-light">Community Impact</a>
+                <a href="#" class="text-decoration-none text-light">Farm Partners</a>
+            </div>
+            <div class="col-md-3 icon">
+                <h4 class="text-light">Follow Us On</h4>
+                <i class="bi bi-whatsapp text-light"></i>
+                <i class="bi bi-facebook text-light"></i>
+                <i class="bi bi-instagram text-light"></i>
+                <i class="bi bi-twitter text-light"></i>
+                <i class="bi bi-threads text-light"></i>
+            </div>
+            </div>
+            
+            <p class="text-light border-top pt-3 text-center">© 2026 Healthy Bites. Made with ❤️ and fresh ingredients.</p>
+        </div>
+    </footer>
+
+    
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

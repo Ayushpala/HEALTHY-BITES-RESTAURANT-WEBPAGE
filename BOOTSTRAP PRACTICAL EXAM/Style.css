@@ -1,0 +1,42 @@
+.collapse{
+     margin-right: 10%;
+}
+
+.menu{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6%;
+}
+
+.card img{
+    height: 200px;
+    object-fit: cover;
+}
+
+.row{
+    gap: 7px;
+    padding: 0px 21px;
+}
+
+.col-md-3 a{
+    display: block;
+    margin: 15px 0px;
+    text-align: center;
+}
+
+.col-md-3 i{
+    margin: 0px 5px;
+}
+
+.icon{
+    padding-left: 40px;
+}
+
+.btn-outline-secondary{
+    border-radius: 50px;
+}
+
+.navbar{
+    background-color: rgb(196 206 216 / 21%) !important;
+}
